@@ -1,12 +1,12 @@
 # Abstract
- Create a project of your own choice, i.e., create a flyer, poster or business letter
+ Create a project of your own choice, i.e., create a flyer, poster or business letter.
 # Introduction - I am creating a flyer/poster to advertise a sporting event at the college.
 ## Details of all items used
  firstly I opened publisher and chose an outline template  to work with to create my flyer. I then started to edit the flyer and Replace the Publisher placeholder text. I then Inserted a photo and Moved, align, and resized the object. saved photos to my documents then insert the picture. also edited boarders of the picture and the background color to make it more appealing. I added a hyperlink for the website for the live link of the game.
 ## Problem statement
  this flyer stands out with color which makes it appealing which I think is good advertising its also very simple and has clear information making it easy to read and understand also the flyer makes it clear about the time of the game also the location. also I would make it laminated so it is water proof.
 # Methodology-
-attract the audience from college to see the poster and get the message across.
+make the flyer attractive and get the message across.
 ![](https://i.postimg.cc/VkPCgFnt/1.png)
 Opened publisher and picked an event flyer/poster to work with to create my flyer for a soccer 
 ![](https://i.postimg.cc/SxLzvzfv/2.png)
